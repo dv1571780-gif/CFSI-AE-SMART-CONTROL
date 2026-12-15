@@ -17,7 +17,7 @@ jobs:
         with:
           gradle-version: '8.9'
       - name: Extract Android project
-        run: unzip -q project.zip -d app-project
+        run: unzip -q CFSI_AE_GITHUB_APK_BUILD_PACK.zip -d app-project
       - name: Build debug APK
         working-directory: app-project
         run: gradle assembleDebug
